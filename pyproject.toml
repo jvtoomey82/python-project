@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "python-project"
+version = "0.1.0"
+description = "Minimal Python 3 project scaffold"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [ { name = "Your Name" } ]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
